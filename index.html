@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Todo App</title>
+  </head>
+  <body>
+    <div style="display: flex; align-items: center; justify-content: flex-end">
+      <i id="themeToggle" data-lucide="moon" class="theme-icon"></i>
+    </div>
+
+    <section class="todo_area">
+      <h1 class="title" style="text-align: center;font-family: sans-serif;">My Tasks</h1>
+      <form class="input-row" id="taskForm">
+        <div class="input-fields">
+          <input
+            id="taskInput"
+            class="task-input"
+            type="text"
+            placeholder="Type your task here..."
+          />
+          <select class="priority-select" id="prioritySelect">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="add-btn"><span>+</span> Add</button>
+        </div>
+        </div>
+      </form>
+  </div>
+
+    </section>
+
+    <section class="tasklist-section">
+
+      <div class="tasklist-header">
+    <div class="left-space"></div>
+
+    <div class="filter-tasks">
+      <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+    </div>
+  </div>
+
+      <ul id="taskList"></ul>
+    </section>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+      lucide.createIcons(); // 👈 REQUIRED
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
